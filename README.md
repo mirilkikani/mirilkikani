@@ -15,8 +15,6 @@ SQL · Python (pandas, NumPy) · Power BI (DAX, Power Query) · Tableau · Looke
 | [Online Retail Customer Analysis](https://github.com/mirilkikani/online-retail-analysis) | SQL (DuckDB) and Python analysis of 776,577 retail transactions (£17.07M, 5,852 customers): seasonality, RFM customer segments and cohort retention |
 | [AI Email Triage with n8n and Gemini](https://github.com/mirilkikani/n8n-ai-email-triage) | n8n workflow that classifies support emails with Google Gemini (category, urgency, DE/EN language), logs them to Google Sheets and alerts on urgent complaints; 15/15 correct on a hand-labelled test set, Looker Studio dashboard |
 
-🚧 More Python and SQL projects in progress.
-
 🌍 English (C1) · German (A2, learning B1)
 
 📫 [LinkedIn](https://www.linkedin.com/in/mirilkikani)
