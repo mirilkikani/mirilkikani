@@ -2,7 +2,7 @@
 
 **Portfolio:** [www.mirilkikani.com](https://www.mirilkikani.com), case studies with real numbers, a SQL console and live data.
 
-M.Sc. Big Data & Business Analytics student at FOM Essen, Germany, with professional experience as a Junior Data Analyst, where I built 5+ Power BI dashboards and cut manual reporting time by about 30%. I'm looking for a working student (Werkstudent) role in data analytics or BI.
+M.Sc. Big Data & Business Analytics student at FOM Essen, Germany, with professional experience as a Junior Data Analyst, where I built 5+ Power BI dashboards and cut manual reporting time by an estimated 30%. I'm looking for a working student (Werkstudent) role in data analytics or BI.
 
 🔧 **Tools I work with**
 SQL · Python (pandas, NumPy) · DuckDB · dbt · Power BI (DAX, Power Query) · Tableau · Looker Studio · Excel · n8n · Google Gemini API · scikit-learn · spaCy · ChromaDB · sentence-transformers · Streamlit · pytest · GitHub Actions · Playwright · Git
